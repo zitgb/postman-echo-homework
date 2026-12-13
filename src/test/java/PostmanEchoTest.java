@@ -10,7 +10,7 @@ public class PostmanEchoTest {
         given()
                 .baseUri("https://postman-echo.com")
                 .contentType("text/plain; charset=UTF-8")
-                .body("some dataa")
+                .body("some data")
                 .when()
                 .post("/post")
                 .then()
